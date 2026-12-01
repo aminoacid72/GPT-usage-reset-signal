@@ -1,23 +1,57 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T22:51:14.098Z",
+  "updatedAt": "2026-12-01T11:16:50.355Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-11-30T22:51:14.092Z",
-    "lastSuccessAt": "2026-11-30T22:51:14.092Z",
-    "lastRunStatus": "checked-0-posts"
+    "lastCheckedAt": "2026-12-01T11:16:50.339Z",
+    "lastSuccessAt": "2026-12-01T11:16:50.339Z",
+    "lastRunStatus": "checked-9-posts"
   },
   "latestObservedPost": {
-    "id": "2125853628250599730",
-    "text": "Banked reset is online",
-    "url": "https://x.com/thsottiaux/status/2125853628250599730",
-    "postCreatedAt": "2026-11-26T07:26:16.000Z"
+    "id": "2127649979397525698",
+    "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
+    "url": "https://x.com/thsottiaux/status/2127649979397525698",
+    "postCreatedAt": "2026-12-01T06:24:19.000Z"
   },
-  "resetHint": null,
+  "resetHint": {
+    "source": "codex-resets",
+    "kind": "scheduled",
+    "start": "2026-12-02T00:00:00.000Z",
+    "end": null,
+    "chancePercent": null,
+    "text": "Global reset tomorrow around 4pm PST. We're so back",
+    "url": "https://x.com/thsottiaux/status/2127647342405054646",
+    "sourceLabel": "Codex Resets",
+    "sourceUrl": "https://codex-resets.com/",
+    "validUntil": "2026-12-02T02:00:00.000Z"
+  },
   "latest": {
-    "reset": null,
+    "reset": {
+      "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
+      "id": "2127647342405054646",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "postCreatedAt": "2026-12-01T06:13:50.000Z",
+      "detectedAt": "2026-12-01T11:16:50.339Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Global reset tomorrow around 4pm PST",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Global reset tomorrow around 4pm PST",
+            "note": "同一事件包含多個時間，需要核對原文"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     "bankCredit": {
       "version": "835ed93f0e9c918ba28d31e16f39e798c0f7c3238ee5db00edc64fc7486984c5",
       "id": "2125784147889393806",
@@ -45,6 +79,30 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
+      "id": "2127647342405054646",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "postCreatedAt": "2026-12-01T06:13:50.000Z",
+      "detectedAt": "2026-12-01T11:16:50.339Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Global reset tomorrow around 4pm PST",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Global reset tomorrow around 4pm PST",
+            "note": "同一事件包含多個時間，需要核對原文"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     {
       "version": "6b5790d016ebf63d0312e82650f7121dca62394f9536fe0b60d437633f237fe2",
       "id": "2125853628250599730",
@@ -494,30 +552,6 @@
             "start": null,
             "end": null,
             "evidence": "@theo I demand a reset",
-            "note": "未形成明確的重置承諾或完成確認"
-          }
-        }
-      ],
-      "deliveryChannels": [],
-      "origin": "live"
-    },
-    {
-      "version": "4d9af2b3bec9bb61cf8d47e37ee68ba3439228225d37ef8a38314cc8826cac0b",
-      "id": "2112432076767289678",
-      "text": "Day 15/ Nevermind, we're still cooking... and reset. Enjoy.",
-      "url": "https://x.com/thsottiaux/status/2112432076767289678",
-      "postCreatedAt": "2026-10-20T06:33:48.000Z",
-      "detectedAt": "2026-10-20T06:39:40.238Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "and reset",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "and reset",
             "note": "未形成明確的重置承諾或完成確認"
           }
         }

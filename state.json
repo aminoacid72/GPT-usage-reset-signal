@@ -3,16 +3,43 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2127649979397525698",
-  "lastCheckedAt": "2026-12-01T11:16:50.339Z",
-  "lastSuccessAt": "2026-12-01T11:16:50.339Z",
-  "lastRunStatus": "checked-9-posts",
-  "postsScanned": 756,
+  "sinceId": "2128040464645542323",
+  "lastCheckedAt": "2026-12-02T09:07:26.012Z",
+  "lastSuccessAt": "2026-12-02T09:07:26.012Z",
+  "lastRunStatus": "checked-5-posts",
+  "postsScanned": 761,
   "matches": [
+    {
+      "version": "805bd3a30b50edf9294842aa36d51d6ac09556b89e8e0e72a4a74046d70d79f0",
+      "id": "2127987172976529572",
+      "canonicalId": "2127987172976529572",
+      "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
+      "createdAt": "2026-12-02T04:44:12.000Z",
+      "url": "https://x.com/thsottiaux/status/2127987172976529572",
+      "media": [],
+      "detectedAt": "2026-12-02T09:07:26.012Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Tomorrow, we reset again",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Tomorrow, we reset again",
+            "note": "未形成明確的重置承諾或完成確認"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-02T09:07:26.015Z"
+    },
     {
       "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
       "id": "2127647342405054646",
-      "canonicalId": "2127647342405054646",
       "text": "Global reset tomorrow around 4pm PST. We're so back",
       "createdAt": "2026-12-01T06:13:50.000Z",
       "url": "https://x.com/thsottiaux/status/2127647342405054646",
@@ -32,10 +59,10 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-01T11:16:50.344Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-01T11:16:50.344Z"
+      ]
     },
     {
       "version": "6b5790d016ebf63d0312e82650f7121dca62394f9536fe0b60d437633f237fe2",
@@ -519,33 +546,6 @@
         }
       ],
       "notifiedAt": "2026-10-22T07:12:06.254Z",
-      "channels": [
-        "github-actions"
-      ]
-    },
-    {
-      "version": "ed5d41aa8bfe4c73cc891ac09420b29bbe0115dd803c2ce9430be134be21cf44",
-      "id": "2112798407928713717",
-      "text": "@theo I demand a reset",
-      "createdAt": "2026-10-21T06:49:29.000Z",
-      "url": "https://x.com/thsottiaux/status/2112798407928713717",
-      "media": [],
-      "detectedAt": "2026-10-21T12:23:38.396Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@theo I demand a reset",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@theo I demand a reset",
-            "note": "未形成明確的重置承諾或完成確認"
-          }
-        }
-      ],
-      "notifiedAt": "2026-10-21T12:23:38.400Z",
       "channels": [
         "github-actions"
       ]
@@ -1308,15 +1308,20 @@
     "2127647342405054646": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
     "2127649228642279840": "c3518bee8020c5155fca23e6ec12099465ae9462625b27436774a0f6461c4476",
     "2127649353124954552": "64fc24d2858875e22ce1542bc2238cccb48dc121271960ff321276724c9a1af0",
-    "2127649979397525698": "56365264db063de76c316b2656856cb2a92341f9f60c0125b384f15a1bddc63e"
+    "2127649979397525698": "56365264db063de76c316b2656856cb2a92341f9f60c0125b384f15a1bddc63e",
+    "2127979299307430090": "35cc6b831e2c5b386ec06c4d6c3ef5772f0f2c3d6cb5bc1da2ffb9e4c86caf29",
+    "2127981425240797284": "d31d21a3a1678fcab3eeb74f66015889801e14e175417b0cc438801af511961a",
+    "2127987172976529572": "805bd3a30b50edf9294842aa36d51d6ac09556b89e8e0e72a4a74046d70d79f0",
+    "2127989535388917983": "b074d51caf823d8fd13074f019bf31f84d26d390471349eca89982d2e808fe9a",
+    "2128040464645542323": "65785fcf8371f5eacbe4f13116214d63a745659ebe3f0aee6c7e64378673237d"
   },
   "eventParserVersion": 6,
   "latestObservedPost": {
-    "id": "2127649979397525698",
-    "canonicalId": "2127649979397525698",
-    "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
-    "createdAt": "2026-12-01T06:24:19.000Z",
-    "url": "https://x.com/thsottiaux/status/2127649979397525698",
+    "id": "2128040464645542323",
+    "canonicalId": "2128040464645542323",
+    "text": "@_samirism wonder where this one is going",
+    "createdAt": "2026-12-02T08:15:58.000Z",
+    "url": "https://x.com/thsottiaux/status/2128040464645542323",
     "media": []
   }
 }

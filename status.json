@@ -1,51 +1,51 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T09:07:26.024Z",
+  "updatedAt": "2026-12-03T11:26:23.679Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-02T09:07:26.012Z",
-    "lastSuccessAt": "2026-12-02T09:07:26.012Z",
-    "lastRunStatus": "checked-5-posts"
+    "lastCheckedAt": "2026-12-03T11:26:23.663Z",
+    "lastSuccessAt": "2026-12-03T11:26:23.663Z",
+    "lastRunStatus": "checked-7-posts"
   },
   "latestObservedPost": {
-    "id": "2128040464645542323",
-    "text": "@_samirism wonder where this one is going",
-    "url": "https://x.com/thsottiaux/status/2128040464645542323",
-    "postCreatedAt": "2026-12-02T08:15:58.000Z"
+    "id": "2128395632465576043",
+    "text": "My dot just confirmed that the reset is done",
+    "url": "https://x.com/thsottiaux/status/2128395632465576043",
+    "postCreatedAt": "2026-12-03T07:47:17.000Z"
   },
   "resetHint": {
     "source": "codex-resets",
-    "kind": "scheduled",
-    "start": "2026-12-03T08:00:00.000Z",
+    "kind": "completed",
+    "start": "2026-12-03T07:47:17.000Z",
     "end": null,
     "chancePercent": null,
-    "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
-    "url": "https://x.com/thsottiaux/status/2127987172976529572",
+    "text": "My dot just confirmed that the reset is done",
+    "url": "https://x.com/thsottiaux/status/2128395632465576043",
     "sourceLabel": "Codex Resets",
     "sourceUrl": "https://codex-resets.com/",
-    "validUntil": "2026-12-03T10:00:00.000Z"
+    "validUntil": "2026-12-05T07:47:17.000Z"
   },
   "latest": {
     "reset": {
-      "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
-      "id": "2127647342405054646",
-      "text": "Global reset tomorrow around 4pm PST. We're so back",
-      "url": "https://x.com/thsottiaux/status/2127647342405054646",
-      "postCreatedAt": "2026-12-01T06:13:50.000Z",
-      "detectedAt": "2026-12-01T11:16:50.339Z",
+      "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
+      "id": "2128395632465576043",
+      "text": "My dot just confirmed that the reset is done",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "postCreatedAt": "2026-12-03T07:47:17.000Z",
+      "detectedAt": "2026-12-03T11:26:23.663Z",
       "events": [
         {
           "type": "reset",
-          "status": "announced",
-          "evidence": "Global reset tomorrow around 4pm PST",
+          "status": "completed",
+          "evidence": "My dot just confirmed that the reset is done",
           "time": {
-            "kind": "unknown",
-            "start": null,
+            "kind": "observed",
+            "start": "2026-12-03T07:47:17.000Z",
             "end": null,
-            "evidence": "Global reset tomorrow around 4pm PST",
-            "note": "同一事件包含多個時間，需要核對原文"
+            "evidence": "My dot just confirmed that the reset is done",
+            "note": "使用公告發文時間；不代表帳戶實際重置時刻"
           }
         }
       ],
@@ -79,6 +79,30 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
+      "id": "2128395632465576043",
+      "text": "My dot just confirmed that the reset is done",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "postCreatedAt": "2026-12-03T07:47:17.000Z",
+      "detectedAt": "2026-12-03T11:26:23.663Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "completed",
+          "evidence": "My dot just confirmed that the reset is done",
+          "time": {
+            "kind": "observed",
+            "start": "2026-12-03T07:47:17.000Z",
+            "end": null,
+            "evidence": "My dot just confirmed that the reset is done",
+            "note": "使用公告發文時間；不代表帳戶實際重置時刻"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     {
       "version": "805bd3a30b50edf9294842aa36d51d6ac09556b89e8e0e72a4a74046d70d79f0",
       "id": "2127987172976529572",
@@ -528,30 +552,6 @@
             "start": null,
             "end": null,
             "evidence": "But yes… that’s a reset!",
-            "note": "未形成明確的重置承諾或完成確認"
-          }
-        }
-      ],
-      "deliveryChannels": [],
-      "origin": "live"
-    },
-    {
-      "version": "2417cdb9e6c0e6c4846af3702c3c24fb721ec4961912d951745e526999497bd1",
-      "id": "2113162277688070445",
-      "text": "Day 17/ Bet you thought we forgot, but no, it’s reset day today.\n\nAlso good time to remind you to get Daybreak Blue access, it only takes 15 mins and you don’t want to have to do it in the middle of an incident.",
-      "url": "https://x.com/thsottiaux/status/2113162277688070445",
-      "postCreatedAt": "2026-10-22T06:55:22.000Z",
-      "detectedAt": "2026-10-22T07:12:06.250Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Day 17/ Bet you thought we forgot, but no, it’s reset day today",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Day 17/ Bet you thought we forgot, but no, it’s reset day today",
             "note": "未形成明確的重置承諾或完成確認"
           }
         }

@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T04:35:47.104Z",
+  "updatedAt": "2026-12-14T21:32:25.333Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-14T04:35:47.097Z",
-    "lastSuccessAt": "2026-12-14T04:35:47.097Z",
-    "lastRunStatus": "checked-17-posts"
+    "lastCheckedAt": "2026-12-14T21:32:25.326Z",
+    "lastSuccessAt": "2026-12-14T21:32:25.326Z",
+    "lastRunStatus": "checked-21-posts"
   },
   "latestObservedPost": {
-    "id": "2132328102026199477",
-    "text": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
-    "url": "https://x.com/thsottiaux/status/2132328102026199477",
-    "postCreatedAt": "2026-12-14T04:13:30.000Z"
+    "id": "2132580017188319690",
+    "text": "@LukeTsiaras @simonw @emollick @bcherny Thanks for saying it",
+    "url": "https://x.com/thsottiaux/status/2132580017188319690",
+    "postCreatedAt": "2026-12-14T20:54:32.000Z"
   },
   "resetHint": null,
   "latest": {

@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T21:32:25.333Z",
+  "updatedAt": "2026-12-15T15:39:21.629Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-14T21:32:25.326Z",
-    "lastSuccessAt": "2026-12-14T21:32:25.326Z",
-    "lastRunStatus": "checked-21-posts"
+    "lastCheckedAt": "2026-12-15T15:39:21.620Z",
+    "lastSuccessAt": "2026-12-15T15:39:21.620Z",
+    "lastRunStatus": "checked-5-posts"
   },
   "latestObservedPost": {
-    "id": "2132580017188319690",
-    "text": "@LukeTsiaras @simonw @emollick @bcherny Thanks for saying it",
-    "url": "https://x.com/thsottiaux/status/2132580017188319690",
-    "postCreatedAt": "2026-12-14T20:54:32.000Z"
+    "id": "2132860519732462030",
+    "text": "@johnennis No, we did not.",
+    "url": "https://x.com/thsottiaux/status/2132860519732462030",
+    "postCreatedAt": "2026-12-15T15:29:09.000Z"
   },
   "resetHint": null,
   "latest": {

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T20:20:56.333Z",
+  "updatedAt": "2026-12-19T23:12:57.073Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
     "lastCheckedAt": "2026-12-19T20:20:56.325Z",
     "lastSuccessAt": "2026-12-19T20:20:56.325Z",
-    "lastRunStatus": "checked-1-posts"
+    "lastRunStatus": "failed-1"
   },
   "latestObservedPost": {
     "id": "2134354170841055365",
@@ -17,15 +17,15 @@
   },
   "resetHint": {
     "source": "codex-resets",
-    "kind": "scheduled",
-    "start": "2026-12-20T00:00:00.000Z",
+    "kind": "completed",
+    "start": "2026-12-19T22:21:11.000Z",
     "end": null,
     "chancePercent": null,
-    "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
-    "url": "https://x.com/thsottiaux/status/2134162240869916889",
+    "text": "Back to 100%. What will you do this weekend? https://t.co/gjEoQM5ZWq",
+    "url": "https://x.com/thsottiaux/status/2134413765903069224",
     "sourceLabel": "Codex Resets",
     "sourceUrl": "https://codex-resets.com/",
-    "validUntil": "2026-12-20T02:00:00.000Z"
+    "validUntil": "2026-12-21T22:21:11.000Z"
   },
   "latest": {
     "reset": {

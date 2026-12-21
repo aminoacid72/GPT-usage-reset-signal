@@ -1,32 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T15:17:16.727Z",
+  "updatedAt": "2026-12-21T22:40:19.056Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-21T15:17:16.720Z",
-    "lastSuccessAt": "2026-12-21T15:17:16.720Z",
-    "lastRunStatus": "checked-2-posts"
+    "lastCheckedAt": "2026-12-21T22:40:19.049Z",
+    "lastSuccessAt": "2026-12-21T22:40:19.049Z",
+    "lastRunStatus": "checked-3-posts"
   },
   "latestObservedPost": {
-    "id": "2134922280706945312",
-    "text": "@Justrandomsfuff No. But we did become really really good at infrastructure and optimization our compute fleet. Model reasoning efforts or capabilities are not changed post-launch.",
-    "url": "https://x.com/thsottiaux/status/2134922280706945312",
-    "postCreatedAt": "2026-12-21T08:01:51.000Z"
+    "id": "2135116346262430156",
+    "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue &amp; Red.",
+    "url": "https://x.com/thsottiaux/status/2135116346262430156",
+    "postCreatedAt": "2026-12-21T20:53:00.000Z"
   },
-  "resetHint": {
-    "source": "codex-resets",
-    "kind": "completed",
-    "start": "2026-12-19T22:21:11.000Z",
-    "end": null,
-    "chancePercent": null,
-    "text": "Back to 100%. What will you do this weekend? https://t.co/gjEoQM5ZWq",
-    "url": "https://x.com/thsottiaux/status/2134413765903069224",
-    "sourceLabel": "Codex Resets",
-    "sourceUrl": "https://codex-resets.com/",
-    "validUntil": "2026-12-21T22:21:11.000Z"
-  },
+  "resetHint": null,
   "latest": {
     "reset": {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",

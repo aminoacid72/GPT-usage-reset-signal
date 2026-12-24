@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T21:34:46.871Z",
+  "updatedAt": "2026-12-24T01:50:19.385Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-23T16:39:33.595Z",
-    "lastSuccessAt": "2026-12-23T16:39:33.595Z",
-    "lastRunStatus": "failed-1"
+    "lastCheckedAt": "2026-12-24T01:50:19.371Z",
+    "lastSuccessAt": "2026-12-24T01:50:19.371Z",
+    "lastRunStatus": "checked-7-posts"
   },
   "latestObservedPost": {
-    "id": "2135615064686363040",
-    "text": "@lucas_builds https://t.co/0EnggJ1HZH",
-    "url": "https://x.com/thsottiaux/status/2135615064686363040",
-    "postCreatedAt": "2026-12-23T05:54:43.000Z"
+    "id": "2135894450614550969",
+    "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+    "url": "https://x.com/thsottiaux/status/2135894450614550969",
+    "postCreatedAt": "2026-12-24T00:24:54.000Z"
   },
   "resetHint": null,
   "latest": {
@@ -68,6 +68,30 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
+      "id": "2135894450614550969",
+      "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+      "url": "https://x.com/thsottiaux/status/2135894450614550969",
+      "postCreatedAt": "2026-12-24T00:24:54.000Z",
+      "detectedAt": "2026-12-24T01:50:19.371Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "or just for fun (generating one for my reset button right now)",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "or just for fun (generating one for my reset button right now)",
+            "note": "未形成明確的重置承諾或完成確認"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
       "id": "2134162240869916889",
@@ -529,30 +553,6 @@
             "end": null,
             "evidence": "@larsencc @bot Not enough resets",
             "note": "討論、請求、弱判斷或否定，不代表已確認的重置"
-          }
-        }
-      ],
-      "deliveryChannels": [],
-      "origin": "live"
-    },
-    {
-      "version": "684703fff5bf0ff96aef635fdc05aac74b5ffbb3d960bb7653f5e4b04cc9f41b",
-      "id": "2114588174249071102",
-      "text": "Day 21/ Wonder what happens the remaining seven days. But today is a reset.",
-      "url": "https://x.com/thsottiaux/status/2114588174249071102",
-      "postCreatedAt": "2026-10-26T05:21:22.000Z",
-      "detectedAt": "2026-10-26T06:55:01.939Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "But today is a reset",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "But today is a reset",
-            "note": "未形成明確的重置承諾或完成確認"
           }
         }
       ],

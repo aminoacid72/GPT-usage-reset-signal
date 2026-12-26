@@ -6,13 +6,12 @@
   "sinceId": "2136554661037646150",
   "lastCheckedAt": "2026-12-25T20:20:53.617Z",
   "lastSuccessAt": "2026-12-25T20:20:53.617Z",
-  "lastRunStatus": "checked-4-posts",
+  "lastRunStatus": "failed-1",
   "postsScanned": 936,
   "matches": [
     {
       "version": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
       "id": "2136547424890200433",
-      "canonicalId": "2136547424890200433",
       "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
       "createdAt": "2026-12-25T19:39:35.000Z",
       "url": "https://x.com/thsottiaux/status/2136547424890200433",
@@ -31,10 +30,10 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-25T20:20:53.623Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-25T20:20:53.623Z"
+      ]
     },
     {
       "version": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",

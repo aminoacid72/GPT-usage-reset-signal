@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T21:51:53.847Z",
+  "updatedAt": "2026-12-27T01:04:39.804Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
@@ -17,15 +17,15 @@
   },
   "resetHint": {
     "source": "codex-resets",
-    "kind": "scheduled",
-    "start": "2026-12-27T00:00:00.000Z",
+    "kind": "completed",
+    "start": "2026-12-25T22:49:48.000Z",
     "end": null,
     "chancePercent": null,
     "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
     "url": "https://x.com/thsottiaux/status/2136595292728484104",
     "sourceLabel": "Codex Resets",
     "sourceUrl": "https://codex-resets.com/",
-    "validUntil": "2026-12-27T02:00:00.000Z"
+    "validUntil": "2026-12-27T22:49:48.000Z"
   },
   "latest": {
     "reset": {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T22:49:58.226Z",
+  "updatedAt": "2026-12-28T02:27:09.112Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
@@ -17,15 +17,15 @@
   },
   "resetHint": {
     "source": "codex-resets",
-    "kind": "scheduled",
-    "start": "2026-12-28T00:00:00.000Z",
+    "kind": "completed",
+    "start": "2026-12-28T00:04:56.000Z",
     "end": null,
     "chancePercent": null,
-    "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST. https://t.co/kNRVie2zPr",
-    "url": "https://x.com/thsottiaux/status/2136995950824673692",
+    "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+    "url": "https://x.com/thsottiaux/status/2137338978378641753",
     "sourceLabel": "Codex Resets",
     "sourceUrl": "https://codex-resets.com/",
-    "validUntil": "2026-12-28T02:00:00.000Z"
+    "validUntil": "2026-12-30T00:04:56.000Z"
   },
   "latest": {
     "reset": {

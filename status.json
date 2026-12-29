@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T20:48:57.420Z",
+  "updatedAt": "2026-12-29T03:16:55.938Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
     "lastCheckedAt": "2026-12-28T20:48:57.406Z",
     "lastSuccessAt": "2026-12-28T20:48:57.406Z",
-    "lastRunStatus": "checked-0-posts"
+    "lastRunStatus": "failed-1"
   },
   "latestObservedPost": {
     "id": "2137338978378641753",
@@ -17,15 +17,15 @@
   },
   "resetHint": {
     "source": "codex-resets",
-    "kind": "completed",
-    "start": "2026-12-28T00:04:56.000Z",
+    "kind": "scheduled",
+    "start": "2026-12-30T08:00:00.000Z",
     "end": null,
     "chancePercent": null,
-    "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
-    "url": "https://x.com/thsottiaux/status/2137338978378641753",
+    "text": "@mgeorgi We will reset again tomorrow",
+    "url": "https://x.com/thsottiaux/status/2137714741552595054",
     "sourceLabel": "Codex Resets",
     "sourceUrl": "https://codex-resets.com/",
-    "validUntil": "2026-12-30T00:04:56.000Z"
+    "validUntil": "2026-12-30T10:00:00.000Z"
   },
   "latest": {
     "reset": {

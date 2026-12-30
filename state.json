@@ -3,11 +3,11 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2137980066672112019",
-  "lastCheckedAt": "2026-12-29T18:56:42.772Z",
-  "lastSuccessAt": "2026-12-29T18:56:42.772Z",
+  "sinceId": "2138024890246799435",
+  "lastCheckedAt": "2026-12-30T00:08:56.291Z",
+  "lastSuccessAt": "2026-12-30T00:08:56.291Z",
   "lastRunStatus": "checked-1-posts",
-  "postsScanned": 959,
+  "postsScanned": 960,
   "matches": [
     {
       "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
@@ -1534,15 +1534,16 @@
     "2137714741552595054": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
     "2137716780995125550": "0a07a1d6d05768bb8d4059c52b45c0849c0f498785510acb949dd483e46eb236",
     "2137718503365054966": "9bb38f55ba60de88c3bdefbed01886e54ff5c36fb2166f681a22de677c5bf242",
-    "2137980066672112019": "4bc0540da3fc503bc401997d005f60383cd0847f4de8b2b75f63f31e8318510e"
+    "2137980066672112019": "4bc0540da3fc503bc401997d005f60383cd0847f4de8b2b75f63f31e8318510e",
+    "2138024890246799435": "246346bab5d69558ecb689c3fbafc740ebb9ecf9614186ea28cabb9f22c569ab"
   },
   "eventParserVersion": 6,
   "latestObservedPost": {
-    "id": "2137980066672112019",
-    "canonicalId": "2137980066672112019",
-    "text": "Morning. What should we improve first thing next year? Anything that is more complicated or not quite working as it should?",
-    "createdAt": "2026-12-29T18:32:24.000Z",
-    "url": "https://x.com/thsottiaux/status/2137980066672112019",
+    "id": "2138024890246799435",
+    "canonicalId": "2138024890246799435",
+    "text": "@AdamHoltererer Need this for groceries",
+    "createdAt": "2026-12-29T21:30:31.000Z",
+    "url": "https://x.com/thsottiaux/status/2138024890246799435",
     "media": []
   }
 }

@@ -3,11 +3,11 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2138187410047631381",
-  "lastCheckedAt": "2026-12-30T20:49:22.380Z",
-  "lastSuccessAt": "2026-12-30T20:49:22.380Z",
-  "lastRunStatus": "checked-6-posts",
-  "postsScanned": 966,
+  "sinceId": "2138435659216089127",
+  "lastCheckedAt": "2026-12-31T01:22:47.078Z",
+  "lastSuccessAt": "2026-12-31T01:22:47.078Z",
+  "lastRunStatus": "checked-10-posts",
+  "postsScanned": 976,
   "matches": [
     {
       "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
@@ -1541,15 +1541,25 @@
     "2138087855608275015": "22bcd4f27dcc3cafd12886aacc1dcc26c9bbb2b479604c7251beb23381f10e8c",
     "2138183421675569180": "a32e25d80d219ad5301b244a626132a7105fffcaf02a957c7767c7947c3ef5cb",
     "2138184585750180332": "92d37eada460e333e21ad97c3516d3d33c79d17fd516fa2d50f240cc966140bf",
-    "2138187410047631381": "d9a0188fdacea8d9364b2a4f20c29302b2fdde073783c75a876112341a5235fc"
+    "2138187410047631381": "d9a0188fdacea8d9364b2a4f20c29302b2fdde073783c75a876112341a5235fc",
+    "2138391202001297668": "e92c08abcf5bf48758c0a19e62db05e97197477cdd8c9d40859d3757931bf4c6",
+    "2138391633905508386": "a6ca3e434b7f40fd166d9da359df4648fd087cd662f9799b4da78b6266901088",
+    "2138392508099121291": "69a5dfeae3a30ae006dcfbd86f33aeb4939be113ea4dce59f453ecf3a5a13556",
+    "2138396989427707926": "552e65ff313bebb90459a08f1cb13a7d34483f253dc893fe6ea81b8105a60bfe",
+    "2138400778054504849": "b589123eeaa2b299dc8f29065a56a8791270b947c9814a70f608154a39ad7a7e",
+    "2138401327361507837": "aec496f230e24375140e7644f7b7eebbeb409f86e8246ec2a9e2e28ca4568ade",
+    "2138418160546218012": "8cb1e0e1117e455c37eb4908635b8c894bd837b38d2dded47f6c04c3860ad842",
+    "2138427656140116438": "5e63f90224ce604bbf7adc0dee25377f552d0be37e7e60f64408e50ec5be4c2a",
+    "2138433617319936035": "38c46c76d7c14558666d165bb85ec4a66c4468e02697691c2a3655e9a55c3901",
+    "2138435659216089127": "0a43d9175dc729f99f0023f912a98856f6869030424af4ade9138e18cde2994a"
   },
   "eventParserVersion": 6,
   "latestObservedPost": {
-    "id": "2138187410047631381",
-    "canonicalId": "2138187410047631381",
-    "text": "Time of the day should not matter.\n\nIf you can share more details in DM on history on/off then can take a look with the team, it definitely influences behavior based on past feedback and trajectories, but what you’re describing sounds more drastic.\n\nIf you want to truly push it, ask to increase the configuration for max subagents to 16 or 32 and use ultra.",
-    "createdAt": "2026-12-30T08:16:18.000Z",
-    "url": "https://x.com/thsottiaux/status/2138187410047631381",
+    "id": "2138435659216089127",
+    "canonicalId": "2138435659216089127",
+    "text": "@itssotsot OpenAI",
+    "createdAt": "2026-12-31T00:42:46.000Z",
+    "url": "https://x.com/thsottiaux/status/2138435659216089127",
     "media": []
   }
 }

@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T20:49:22.391Z",
+  "updatedAt": "2026-12-31T01:22:47.085Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-30T20:49:22.380Z",
-    "lastSuccessAt": "2026-12-30T20:49:22.380Z",
-    "lastRunStatus": "checked-6-posts"
+    "lastCheckedAt": "2026-12-31T01:22:47.078Z",
+    "lastSuccessAt": "2026-12-31T01:22:47.078Z",
+    "lastRunStatus": "checked-10-posts"
   },
   "latestObservedPost": {
-    "id": "2138187410047631381",
-    "text": "Time of the day should not matter.\n\nIf you can share more details in DM on history on/off then can take a look with the team, it definitely influences behavior based on past feedback and trajectories, but what you’re describing sounds more drastic.\n\nIf you want to truly push it, ask to increase the configuration for max subagents to 16 or 32 and use ultra.",
-    "url": "https://x.com/thsottiaux/status/2138187410047631381",
-    "postCreatedAt": "2026-12-30T08:16:18.000Z"
+    "id": "2138435659216089127",
+    "text": "@itssotsot OpenAI",
+    "url": "https://x.com/thsottiaux/status/2138435659216089127",
+    "postCreatedAt": "2026-12-31T00:42:46.000Z"
   },
   "resetHint": {
     "source": "codex-resets",

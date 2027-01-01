@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T22:00:14.427Z",
+  "updatedAt": "2027-01-01T02:37:10.280Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
@@ -17,15 +17,15 @@
   },
   "resetHint": {
     "source": "codex-resets",
-    "kind": "scheduled",
-    "start": "2027-01-01T08:00:00.000Z",
+    "kind": "completed",
+    "start": "2027-01-01T01:10:43.000Z",
     "end": null,
     "chancePercent": null,
-    "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
-    "url": "https://x.com/thsottiaux/status/2138488687654748540",
+    "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. https://t.co/U3VdjwTKr7",
+    "url": "https://x.com/thsottiaux/status/2138805081932001443",
     "sourceLabel": "Codex Resets",
     "sourceUrl": "https://codex-resets.com/",
-    "validUntil": "2027-01-01T10:00:00.000Z"
+    "validUntil": "2027-01-03T01:10:43.000Z"
   },
   "latest": {
     "reset": {
